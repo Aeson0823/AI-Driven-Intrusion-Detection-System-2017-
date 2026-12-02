@@ -1,0 +1,20 @@
+{
+    "model": "RandomForestClassifier",
+    "training_rows": 2017889,
+    "number_of_features": 78,
+    "benign_training_rows": 1677187,
+    "malicious_training_rows": 340702,
+    "training_time_seconds": 151.32,
+    "parameters": {
+        "n_estimators": 50,
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "bootstrap": true,
+        "max_samples": 0.5,
+        "random_state": 42,
+        "n_jobs": 2
+    },
+    "model_file": "C:\\Users\\aeson\\OneDrive - Sunway Education Group\\sunway uni\\study\\sem6\\advanced topics in computer security\\assignment\\ML-IDS\\models\\random_forest_baseline.joblib"
+}
